@@ -1,0 +1,11 @@
+{
+  "name": "YAKU — Gestión inteligente del agua",
+  "short_name": "YAKU",
+  "description": "Sistema inteligente, offline e intercultural para monitorear, predecir y gestionar el agua.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f8fb",
+  "theme_color": "#0879bb",
+  "orientation": "portrait",
+  "lang": "es-PE"
+}
